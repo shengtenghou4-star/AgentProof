@@ -1,5 +1,7 @@
 # AgentProof
 
+[Hugging Face · Browser demo](https://huggingface.co/spaces/shengtenghou4/agentproof)
+
 [![CI](https://github.com/shengtenghou4-star/AgentProof/actions/workflows/ci.yml/badge.svg)](https://github.com/shengtenghou4-star/AgentProof/actions/workflows/ci.yml)
 [![Live Demo](https://img.shields.io/badge/live-demo-5ee7ff)](https://shengtenghou4-star.github.io/AgentProof/)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
